@@ -1,0 +1,198 @@
+/* Shared colors, spacing and box sizing */
+:root {
+  --paper: #fcfcfc;
+  --surface: #fff;
+  --ink: #444;
+  --muted: #555;
+  --accent: #23699e;
+  --tint: #edf4fa;
+  --line: #dce2e7;
+  --header-height: 72px;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  padding-top: var(--header-height);
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.65 system-ui, sans-serif;
+}
+
+h1, h2, .site-name {
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+h1 { margin: 0 0 16px; font-size: clamp(2.6rem, 6vw, 4rem); }
+h2 { margin: 0 0 12px; font-size: 1.65rem; }
+p { margin: 0 0 16px; }
+img { display: block; max-width: 100%; height: auto; }
+figure { margin: 0; }
+a { color: var(--accent); text-underline-offset: 0.2em; }
+button {
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+
+button[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--tint);
+  color: var(--accent);
+}
+
+/* The same fixed header appears on all four pages */
+.site-header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 1;
+  height: var(--header-height);
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: min(100% - 32px, 1040px);
+  height: 100%;
+  margin-inline: auto;
+}
+
+.site-name { color: var(--accent); font-size: 1.2rem; }
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-links a {
+  display: block;
+  padding: 6px 10px;
+  color: var(--ink);
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.nav-links a[aria-current="page"] {
+  color: var(--accent);
+  text-decoration: underline;
+  font-weight: 700;
+}
+
+.nav-links a:hover, button:hover { background: var(--tint); }
+a:hover { color: var(--accent); text-decoration: underline; }
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Page and image layouts */
+.page {
+  width: min(100% - 32px, 960px);
+  margin-inline: auto;
+  padding-block: clamp(36px, 8vw, 92px) 64px;
+}
+
+.intro { max-width: 60ch; color: var(--muted); }
+.home { text-align: center; }
+.home .intro { margin: 0 auto 32px; }
+
+.home-photo {
+  overflow: hidden;
+  border-radius: 8px;
+  background: var(--tint);
+}
+
+.home-photo img, .gallery-main img {
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-block: 32px;
+}
+
+.avatar { width: min(38%, 180px); border-radius: 50%; }
+
+.about-section {
+  max-width: 68ch;
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.photo-list, .notes-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.photo-card, .note-card {
+  flex: 1 1 250px;
+  margin: 0;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.photo-card img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.photo-card figcaption, .note-card { padding: 16px; }
+.filming-locations { margin-top: 40px; }
+.note-card { flex-basis: 320px; }
+.note-figure { margin: 12px 0 16px; }
+.note-figure img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.note-figure figcaption { margin-top: 8px; color: var(--muted); font-size: 0.9rem; }
+.note-card p:last-child { margin-bottom: 0; }
+.note-category { color: var(--accent); font-weight: 700; }
+
+.gallery-main figcaption{
+  margin-top: 10px;
+  color: var(--muted);
+}
+
+.gallery-main img{
+  border-radius: 8px;
+}
+
+.filter-controls, .gallery-choices{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-block: 16px;
+}
+
+.gallery-choice img{
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.filter-status {
+  color: var(--muted);
+}
+

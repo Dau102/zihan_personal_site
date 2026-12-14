@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>
+            NBA | Zihan
+        </title>
+        <link rel="stylesheet" href="style.CSS">
+        <script src="nba-gallery.js" defer></script>
+    </head>
+
+    <body>
+        <header class="site-header">
+            <!-- div 独占一行 -->
+            <div class="header-inner">
+                <span class="site-name">Zihan's Home Page</span>
+
+                <nav aria-label="Main navigation">
+                    <!-- u:unordered, l:list -->
+                    <ul class="nav-links">
+                        <!-- l:list, i:item -->
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About me</a></li>
+                        <li><a href="nba.html" aria-current="page">NBA</a></li>
+                        <li><a href="breaking-bad.html">Breaking Bad</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main class="page">
+            <h1>NBA</h1>
+            <p class="intro">
+                I like to rewatch a possession and follow a different player each time. These views from Chicago's United Center give me different places to look.
+            </p>
+            <figure class="gallery-main">
+                <img id="gallery-image" src="assets/arena.jpg" alt="arena" width="900">
+                <figcaption id="gallery-caption">The arena. At the United Center, the court is the brightest part of the room. I like how the wide view shows the crowd and the game together. </figcaption>
+            </figure>
+
+            <div class="gallery-choices" role="group" aria-label="Choose a gallery photo" hidden>
+                <button type="button" class="gallery-choice" aria-pressed="true"
+                data-src="assets/arena.jpg" data-alt="button arena"
+                data-caption="The arena. At the United Center, the court is the brightest part of the room. I like how the wide view shows the crowd and the game together.">
+                    <img src="assets/arena.jpg" alt="arena" width="120">
+                    <span>The arena</span>
+                </button>
+
+                <button type="button" class="gallery-choice" aria-pressed="false"
+                data-src="assets/bulls-court.jpg" data-alt="button bulls-court"
+                data-caption="From the stands. This view of a Bulls home game makes it easier to watch how players spread across the floor.">
+                    <img src="assets/bulls-court.jpg" alt="bulls-court" width="120">
+                    <span>The bulls-court</span>
+                </button>
+
+                <button type="button" class="gallery-choice" aria-pressed="false"
+                data-src="assets/bulls-game.jpg" data-alt="button bulls-game"
+                data-caption="Game action. On my next rewatch, I want to follow the players away from the ball and see what opens up the next pass.">
+                    <img src="assets/bulls-game.jpg" alt="bulls-game" width="120">
+                    <span>The bulls-game</span>
+                </button>
+
+            </div>
+        </main>
+    </body>
+
+</html>

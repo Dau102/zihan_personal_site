@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>
+            Breaking Bad | Zihan
+        </title>
+        <link rel="stylesheet" href="style.CSS">
+        <script src="breaking-bad-filter.js" defer></script>
+    </head>
+
+    <body>
+        <header class="site-header">
+            <!-- div 独占一行 -->
+            <div class="header-inner">
+                <span class="site-name">Zihan's Home Page</span>
+
+                <nav aria-label="Main navigation">
+                    <!-- u:unordered, l:list -->
+                    <ul class="nav-links">
+                        <!-- l:list, i:item -->
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About me</a></li>
+                        <li><a href="nba.html">NBA</a></li>
+                        <li><a href="breaking-bad.html" aria-current="page">Breaking Bad</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main class="page">
+            <h1>Breaking Bad</h1>
+            <p class="intro">
+                A few spoiler-light viewing notes about the people and ideas I pay attention to when I watch the series.
+            </p>
+            <div class="filter-controls" role="group" aria-label="Filter viewing notes">
+                <button type="button" class="filter-button" data-filter="all" aria-pressed="true">
+                    All
+                </button>
+                <button type="button" class="filter-button" data-filter="characters" aria-pressed="false">
+                    Characters
+                </button>
+                <button type="button" class="filter-button" data-filter="creators" aria-pressed="false">
+                    Creators
+                </button>
+            </div>
+            <p id="filter-status" class="filter-status" role="status">Showing 4 of 4 notes.</p>
+
+
+            <div class="notes-list">
+                <article class="note-card" data-category="characters">
+                    <h2>Walter White</h2>
+                    <p class="note-category">Characters</p>
+                    <figure class="note-figure">
+                        <img src="assets/walter-white.jpg" alt="walter-white" width="440">
+                        <figcaption>
+                            Bryan Cranston at the 2013 Breaking Bad panel.
+                        </figcaption>
+                    </figure>
+                    <p>
+                        I pay attention to the gap between Walter's explanation and what his choices reveal about himself. 
+                    </p>
+                </article>
+
+                <article class="note-card" data-category="characters">
+                    <h2>Jesse Pinkman</h2>
+                    <p class="note-category">Characters</p>
+                    <figure class="note-figure">
+                        <img src="assets/jesse-pinkman.jpg" alt="jesse-pinkman" width="440">
+                        <figcaption>
+                            Aaron Paul at the 2013 Breaking Bad panel.
+                        </figcaption>
+                    </figure>
+                    <p>
+                        When Jesse hesitates, I find myself watching what he is willing to go along with and where he draws a line.
+                    </p>
+                </article>
+                </article>
+                <article class="note-card" data-category="creators">
+                    <h2>Vince Gilligan</h2>
+                    <p class="note-category">Creators</p>
+                    <figure class="note-figure">
+                    <img src="assets/vince-gilligan.jpg" alt="Vince Gilligan at a Breaking Bad panel" width="440">
+                    <figcaption>
+                        Vince Gilligan, series creator and writer.
+                    </figcaption>
+                    </figure>
+                    <p>Gilligan created Breaking Bad and wrote its pilot. I like how the first episode sets up Walter's story through choices that have consequences later.</p>
+                </article>
+                <article class="note-card" data-category="creators">
+                    <h2>Rian Johnson</h2>
+                    <p class="note-category">Creators</p>
+                    <figure class="note-figure">
+                    <img src="assets/rian-johnson.jpg" alt="Portrait of director Rian Johnson" width="440">
+                    <figcaption>
+                        Rian Johnson, episode director.
+                    </figcaption>
+                    </figure>
+                    <p>Johnson directed the episode Ozymandias. When I revisit it, I pay attention to how the framing and pacing build tension.</p>
+                </article>
+
+                <section id="filming-locations" class="filming-locations">
+                    <h2>Filming Location</h2>
+                    <div class="photo-list">
+                        <figure class="photo-card">
+                            <img src="assets/twisters.jpg" alt="twisters" width="480">
+                            <figcaption>Los Pollos Hermanos. The Twisters restaurant stood in for the series' chicken restaurant. </figcaption>
+                        </figure>
+                        <figure class="photo-card">
+                            <img src="assets/car-wash.jpg" alt="car-wash" width="480">
+                            <figcaption>A1A Car Wash. This Albuquerque car wash appears in the series as the A1A Car Wash. </figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+
+            </div>
+
+    </body>
+
+</html>
